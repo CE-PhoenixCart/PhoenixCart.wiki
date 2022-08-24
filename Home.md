@@ -1,1 +1,1 @@
-Welcome to the PhoenixCart wiki!
+Welcome to the CE PhoenixCart developers' guide!
