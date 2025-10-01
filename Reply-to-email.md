@@ -8,4 +8,8 @@ INSERT INTO configuration
 
 Change the root@localhost as appropriate for your server.  E.g. to the same setting as STORE_OWNER_EMAIL_ADDRESS.  
 
-When you do this, it will automatically move the sending email to the Reply-to header.  You can see the code at https://github.com/CE-PhoenixCart/PhoenixCart/blob/1.0.8.5/includes/system/versioned/1.0.8.5/email.php#L389..L391 (the line numbers may change in the future).  
+When you do this, it will automatically move the sending email to the Reply-to header.  You can see the code at https://github.com/CE-PhoenixCart/PhoenixCart/blob/1.0.8.5/includes/system/versioned/1.0.8.5/email.php#L389..L391 (the line numbers may change in the future). 
+
+Note that this setting was added to the Admin Area for easy updating.  Please look here first.
+Your Admin > Email Options > Email From 
+Email From must be a working inbox at your hosting account.
